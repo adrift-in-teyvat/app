@@ -880,7 +880,7 @@ __metadata:
     pixi.js: "npm:^8.12.0"
     react: "npm:^19.1.1"
     react-dom: "npm:^19.1.1"
-    react-router: "npm:^7.8.0"
+    react-router: "npm:^7.12.0"
     react-router-dom: "npm:^7.8.0"
     tailwindcss: "npm:^4.1.11"
     typescript: "npm:^5.9.2"
@@ -1884,7 +1884,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-router@npm:7.8.0, react-router@npm:^7.8.0":
+"react-router@npm:7.8.0":
   version: 7.8.0
   resolution: "react-router@npm:7.8.0"
   dependencies:
@@ -1897,6 +1897,22 @@ __metadata:
     react-dom:
       optional: true
   checksum: 10c0/e2d81a1d673ed5d0851810defc19b7db9d8350e31169e1938efe8392b0b995f4faf7b4c9416c257935e2f28c65297a412a053b39e68ac76095130808c5b24db1
+  languageName: node
+  linkType: hard
+
+"react-router@npm:^7.12.0":
+  version: 7.12.0
+  resolution: "react-router@npm:7.12.0"
+  dependencies:
+    cookie: "npm:^1.0.1"
+    set-cookie-parser: "npm:^2.6.0"
+  peerDependencies:
+    react: ">=18"
+    react-dom: ">=18"
+  peerDependenciesMeta:
+    react-dom:
+      optional: true
+  checksum: 10c0/abde366f716cb3961a5a390c278375c0591bace5773e1b4420001f0a913b4dd53d490e7dea866acebcac2c0fa07378aa83702769d449449027406ed517a8ea00
   languageName: node
   linkType: hard
 
